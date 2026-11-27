@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Lifestyle Photography",
+  "version": "1.0",
+  "description": "Everyday digital photography across home, hospitality, work, travel, and small social gatherings.",
+  "presets": [
+    {
+      "title": "Morning at Home",
+      "category": "Home",
+      "prompt": "A contemporary lifestyle photograph with the easy exposure of a quiet morning indoors. Existing objects keep their everyday placement, and pale daylight from nearby openings gives surfaces a soft gradient. Keep light fabrics detailed and darker corners readable. Use a comfortable eye-level or seated view, with just enough depth to hold the subject and the objects that make the room feel lived in."
+    },
+    {
+      "title": "Cafe Mixed Light",
+      "category": "Hospitality",
+      "prompt": "A casual cafe photograph where daylight and existing warm interior light meet in the same frame. Preserve the separate color of each source so the nearer daylight feels clean and the interior retains its warmth. Slightly soft foreground edges can suggest the photographer is seated close by. Keep the main point of interest distinct from the natural variation of the surrounding room."
+    },
+    {
+      "title": "Kitchen Worktop Candid",
+      "category": "Home",
+      "prompt": "An everyday photograph of an activity in progress with enough depth of field to show the hands and the nearby working surface together. Use the ordinary light already present in the scene to reveal small changes in texture and gloss. Keep the slight irregularity of objects as they were left mid-task. The frame feels made from a standing observer's height, with clear but modestly sharpened detail."
+    },
+    {
+      "title": "Shared Table from a Seat",
+      "category": "Gathering",
+      "prompt": "A small gathering photographed from the height of someone sitting at the table. Let nearby edges and objects fall slightly out of focus while faces and gestures across the table stay readable. Carry the room's existing light through the frame and let reflected light settle naturally on glass or cutlery where present. Keep the timing casual, with different people caught at slightly different points in their movements."
+    },
+    {
+      "title": "Travel Diary in Full Sun",
+      "category": "Travel",
+      "prompt": "An everyday travel photograph in bright daylight with clear visibility across the scene. Sunlit surfaces stay bright, shadows have firm edges and nearby reflected light fills them slightly. Use a moderate depth of field so the place remains identifiable from the details in the distance. Keep colors clear and faithful, with the straightforward composition of a photograph taken while passing through."
+    },
+    {
+      "title": "Apartment Lamplight Snapshot",
+      "category": "Home",
+      "prompt": "A contemporary indoor snapshot exposed for the warm practical lights already in the room. Light pools gently around those sources, and the rest of the scene stays dim with soft transitions between visible surfaces. Preserve the cooler colors of any light arriving from elsewhere. Fine low-light texture in the shadows and modest local contrast give the frame the feel of a real handheld evening photograph."
+    },
+    {
+      "title": "In Motion on the Commute",
+      "category": "Everyday Movement",
+      "prompt": "An everyday urban photograph made while the subject or camera is in motion. Keep the main gesture recognizable, with a small amount of directional blur in passing surroundings or at the edges of the frame. Available light carries its usual differences in color and intensity across the scene. The image feels like one unplanned exposure made on the move, with enough clarity to show where it happened."
+    },
+    {
+      "title": "Ordinary Workday Reportage",
+      "category": "Work",
+      "prompt": "A contemporary workplace photograph made with the calm timing of everyday reportage. Hold both the main activity and the nearby details that explain it in useful focus. Let existing overhead and window light balance naturally, with paper, screens and skin each holding a plausible exposure. Preserve practical objects where they are and keep the perspective at the height and distance of someone sharing the space."
+    }
+  ]
+}

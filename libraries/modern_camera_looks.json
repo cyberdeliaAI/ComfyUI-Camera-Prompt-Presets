@@ -1,0 +1,47 @@
+{
+  "name": "Modern Digital Camera Looks",
+  "version": "1.0",
+  "description": "Contemporary capture and processing signatures for smartphones, digital compacts, DSLR and mirrorless cameras.",
+  "presets": [
+    {
+      "title": "Main-Camera Smartphone Daylight",
+      "category": "Smartphone",
+      "prompt": "The clean look of a recent smartphone's default rear camera in daylight. Moderate wide-angle perspective keeps the surroundings easy to read, with mostly deep focus and firm local detail. Computational exposure keeps bright sky and nearby shadows usable in the same frame. Fine foliage and hair show a slight edge emphasis, and the colors have the polished consistency of an ordinary phone photo saved straight from the camera."
+    },
+    {
+      "title": "Phone Portrait Mode",
+      "category": "Smartphone",
+      "prompt": "The look of a recent smartphone in portrait mode, with a sharp subject and a gentle depth-map blur behind them. Detail stays crisp on the face, with slightly more abrupt transitions along fine hair and edges the depth map has to separate. More distant objects soften more strongly. Keep the natural perspective and color of the original scene so the effect reads as phone processing applied to a real exposure."
+    },
+    {
+      "title": "Phone Night Mode",
+      "category": "Smartphone",
+      "prompt": "The appearance of a modern phone night-mode exposure with shadows lifted by several aligned frames. Static details are surprisingly legible for the available light, while small moving areas can look a little softer. Bright sources retain their own color with gentle halos and surrounding darkness still looks like night. Keep the fine texture slightly smoothed in the deepest shadows and preserve the practical illumination of the scene."
+    },
+    {
+      "title": "Ultrawide Phone Capture",
+      "category": "Smartphone",
+      "prompt": "A modern ultrawide phone photograph that takes in more of the existing setting from the same camera position. Near objects look larger relative to the background, and forms at the outer edges stretch slightly after lens correction. Hold most of the scene in focus and let fine detail become a little weaker toward the corners. A level camera and plausible straight lines give the wide view the feel of a real phone exposure."
+    },
+    {
+      "title": "Full-Frame Mirrorless Raw",
+      "category": "Interchangeable Lens",
+      "prompt": "The look of a modern full-frame mirrorless raw file with a restrained edit. Bright areas have smooth tonal transitions, and slightly lifted shadows show fine texture without flattening the scene. Keep gradients and subtle colors clean and let the focus fall away optically according to the existing composition. The finish retains the softness of tiny details alongside crisp larger edges, as in a carefully developed digital file."
+    },
+    {
+      "title": "Neutral DSLR JPEG",
+      "category": "Interchangeable Lens",
+      "prompt": "A neutral straight-out-of-camera DSLR JPEG with familiar color, a smooth midtone curve and a modestly crisp focus plane. The white balance feels consistent with a single exposure, allowing warmer and cooler light sources to retain their own character. Keep a little texture in darker tones and let focus soften naturally with distance. This is the everyday output of a digital camera set to its standard picture style."
+    },
+    {
+      "title": "One-Inch Pocket Zoom",
+      "category": "Compact Camera",
+      "prompt": "A contemporary one-inch-sensor compact photograph made at the middle of its optical zoom range. The slightly tighter field of view brings distant details closer without exaggerating nearby features. Keep the subject sharply resolved, with a modest amount of true optical softness behind it and some remaining background detail. Natural color and mild corner falloff give the image the character of a small digital travel camera."
+    },
+    {
+      "title": "High-ISO Mirrorless Available Light",
+      "category": "Interchangeable Lens",
+      "prompt": "A handheld modern mirrorless photograph taken in low available light at a high sensor sensitivity. Exposure holds the main subject clearly while fine, neutral luminance noise remains in darker surfaces. Bright signage, screens or lamps retain believable highlights where present. Keep the slight variation in detail across the frame that comes from a fast lens and a single short exposure, with the natural balance of the existing light sources."
+    }
+  ]
+}

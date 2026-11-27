@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Glamour Photography",
+  "version": "1.0",
+  "description": "Polished contemporary glamour portraits, from understated tonal finishing to expressive evening light and movement.",
+  "presets": [
+    {
+      "title": "Understated Glamour Finish",
+      "category": "Glamour Finish",
+      "prompt": "A contemporary glamour photograph with a quiet, polished finish. Let broad highlights follow the shape of the face, with a small bright accent on the lips and a soft sheen wherever the light actually lands. Keep the natural variation in skin color and the fine texture around the eyes. Delicate tonal separation in the shadows gives the image depth while the original pose, styling and setting carry the photograph."
+    },
+    {
+      "title": "Warm Vanity Glow",
+      "category": "Evening Glamour",
+      "prompt": "Warm light from near the camera gives the photograph the intimacy of a modern dressing-room portrait. Small, softly defined reflections brighten the eyes, with a gentle amber gradient along the cheek and jaw. Keep ambient detail in the darker parts of the scene and render cosmetics and reflective surfaces with localized highlights. The color stays warm around the light source and more neutral elsewhere, with the original setting still recognizable."
+    },
+    {
+      "title": "Silver Rim Glamour",
+      "category": "Dramatic Glamour",
+      "prompt": "An elegant glamour photograph with cool, narrow edge light catching hair, shoulders and any reflective fabric already in the scene. A broad neutral key gives the face a clear shape and a readable expression, while the background falls a little darker. Preserve delicate highlight detail along the rim and soft transitions on the skin. The color contrast is concentrated in the light, with realistic skin tones at the center."
+    },
+    {
+      "title": "High-Sheen Evening Portrait",
+      "category": "Evening Glamour",
+      "prompt": "A polished evening portrait with a small directional key that leaves defined, glossy highlights on hair, lips and lustrous fabric. The bright points have clean edges and taper quickly into deeper, softly filled shadows. Preserve the shape of the expression and the texture within the highlights so the effect feels like carefully controlled event photography. Let the existing outfit and surroundings provide their own color."
+    },
+    {
+      "title": "Glamour in Motion",
+      "category": "Movement",
+      "prompt": "A glamour photograph taken at the crest of a movement already implied by the scene. Keep the eyes or main point of interest crisp as hair and loose fabric show a fine trace of motion at the edges. Let reflected light break into narrow streaks along moving material, with the still areas retaining texture. Keep the camera perspective steady so the movement reads as a single photographic instant."
+    },
+    {
+      "title": "Low-Key Chiaroscuro Glamour",
+      "category": "Dramatic Glamour",
+      "prompt": "A low-key glamour portrait with light arriving from one side through a narrow opening. The illuminated profile, cheek or shoulder emerges gradually from shadow, with just enough soft reflected light to read the far side. Rich near-black tones still hold a little detail in hair and dark clothing. Preserve the original pose and composition, letting the transition between light and shadow supply most of the drama."
+    },
+    {
+      "title": "Pearlescent Glamour",
+      "category": "Glamour Finish",
+      "prompt": "A luminous glamour photograph with a pearly tonal finish and softly colored reflections. The highlights rise gently through cream and pale silver, while natural pinks and browns in the skin stay distinct through the midtones. Keep hair strands, fabric grain and facial detail clear at the focus plane. A slight lift at the dark end of the image gives the photograph an airy finish while retaining depth."
+    },
+    {
+      "title": "Direct-Flash Arrival Portrait",
+      "category": "Event Glamour",
+      "prompt": "A contemporary arrival portrait caught with a crisp direct flash balanced against the ambient scene. The face is bright for an instant, with sharp glints on polished details and a short, defined shadow behind nearby forms. Keep some of the background's own light and true color so the frame feels like an actual event photograph. A spontaneous expression and a slightly imperfect frame suit the moment."
+    }
+  ]
+}

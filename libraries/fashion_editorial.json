@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Fashion Editorial",
+  "version": "1.0",
+  "description": "Modern fashion photography focused on silhouette, garment construction, styling, and editorial framing.",
+  "presets": [
+    {
+      "title": "Sculptural Runway Silhouette",
+      "category": "Runway",
+      "prompt": "A contemporary runway photograph that makes the outline of the existing garment easy to read from head to toe. Directional overhead light separates the outer edges of the clothes from the surrounding space and gives folds a clear rhythm. Keep the camera roughly level to preserve the garment's proportions. The face and the leading edge of the clothing stay crisp as the movement of the walk gives the frame its energy."
+    },
+    {
+      "title": "Minimal Lookbook Framing",
+      "category": "Lookbook",
+      "prompt": "A modern lookbook photograph with level framing and clean space around the figure. The camera is far enough back to keep the proportions of the silhouette familiar, with moderate depth of field across the garment. Broad even light reveals seams, weave and the volume of the fabric in its actual colors. Let the existing surroundings remain visible as a simple frame for the styling."
+    },
+    {
+      "title": "Streetwear in Mid-Step",
+      "category": "Street Style",
+      "prompt": "A contemporary street-style fashion photograph that feels caught mid-step at an easy walking pace. Leave enough room around the subject to read how the outfit hangs in motion, with folds staying sharp near the body and looser hems showing slight movement. Keep the surrounding surfaces and ambient light recognizable. A slightly off-center frame gives the picture the energy of a quick editorial capture."
+    },
+    {
+      "title": "Layered Knitwear Editorial",
+      "category": "Fabric and Cut",
+      "prompt": "An editorial photograph that gives the existing layers distinct depth and texture. Broad side light settles into the spaces under hems and along overlapping edges, revealing the yarn or weave wherever the fabric is visible. Keep adjacent pieces separate with small shifts in tone and focus. The photograph retains the original styling, with the weight and drape of the layers providing the main read."
+    },
+    {
+      "title": "Tailoring and Seam Detail",
+      "category": "Fabric and Cut",
+      "prompt": "A contemporary tailoring photograph with enough depth of field to hold the construction of the garment in clear focus. Let a soft angled light bring out the edge of a seam, the fold of a lapel or the line where fabric meets shadow. Keep dark fabrics separated through fine tonal differences. The framing and finish draw attention to fit and structure while leaving the existing garments and styling intact."
+    },
+    {
+      "title": "Accessory-Led Editorial",
+      "category": "Accessories",
+      "prompt": "A fashion editorial photograph with selective focus on an accessory already present in the scene. A clean, medium-sized reflection reveals the shape and material of the detail, with small imperfections visible at the point of focus. Leave enough of the figure and their outfit readable to show how the accessory is worn. Keep the background colors restrained so the eye returns to the chosen detail."
+    },
+    {
+      "title": "Backstage Fitting Frame",
+      "category": "Backstage",
+      "prompt": "A contemporary behind-the-scenes fashion photograph with the observational feel of a fitting session. Keep the camera at a working distance and hold foreground details from the existing scene in partial focus. Available light can vary slightly across the outfit, making pinned, folded or unfinished details feel tangible where present. Preserve the original gesture and allow the edges of the composition to feel casually interrupted."
+    },
+    {
+      "title": "Outdoor Fashion in Open Shade",
+      "category": "Location Editorial",
+      "prompt": "A location fashion photograph made in broad open shade, with the clothing and the surrounding scene both clearly readable. Cool skylight reveals the true colors of the outfit, and the brighter background gives the outline a clean separation. Use depth of field to soften fine background detail while keeping the setting recognizable. Frame with enough breathing room to show how the figure and the location relate."
+    }
+  ]
+}

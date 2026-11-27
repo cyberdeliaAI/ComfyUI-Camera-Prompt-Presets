@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Beauty Photography",
+  "version": "1.0",
+  "description": "Beauty photography suffixes for material detail, skin texture, cosmetics, hair, and carefully controlled reflections.",
+  "presets": [
+    {
+      "title": "Sheer Skin Campaign",
+      "category": "Skin",
+      "prompt": "A close beauty photograph with the transparent finish of a modern skincare campaign. Diffuse frontal light spreads smoothly across the face, letting fine pores, freckles and small changes in color show through. The brighter areas have a soft hydrated sheen with clear edges around the lashes and brows. Keep the color gentle and the shadows light enough to reveal texture while preserving the face's natural shape."
+    },
+    {
+      "title": "Matte Makeup Detail",
+      "category": "Makeup",
+      "prompt": "A contemporary beauty photograph that resolves the powdery, softly absorbent surface of matte makeup. Broad angled light reveals small differences between the finish on the cheeks, around the eyes and at the lips. Saturated colors stay faithful and small transitions at the edges of the makeup remain visible. Keep the surrounding skin dimensional and finely detailed, with a quiet background that lets the makeup read clearly."
+    },
+    {
+      "title": "Gloss Texture Close-Up",
+      "category": "Makeup",
+      "prompt": "A tight beauty crop rendered with carefully placed reflections across any glossy finishes already described. An elongated soft reflection shows the curve of a glossy surface, with a smaller bright glint where that curve steepens. Preserve the surrounding fine texture and keep the color recognizable through the reflection. The polished areas feel wet or lacquered according to the existing styling, while the rest of the photograph has a restrained exposure."
+    },
+    {
+      "title": "Precision Eye Makeup",
+      "category": "Makeup",
+      "prompt": "A tightly framed beauty photograph that gives the eye area and its existing makeup the most detail. Use broad, neutral light and sufficient depth to resolve lash roots, individual brow hairs and the edges of pigment. A small rectangular catchlight adds a clear point of reflection without obscuring the iris. Preserve tiny differences in tone and texture across the eyelid and keep the original makeup design legible."
+    },
+    {
+      "title": "Lip Color Fidelity",
+      "category": "Makeup",
+      "prompt": "A beauty photograph with emphasis on the actual color and finish of the lips. Soft, neutral light shows the shift from the outer edge to the center and renders the fine lines that follow the lip shape. Keep surrounding skin in the same color balance so the lip color looks true in context. Any existing matte, satin or gloss finish remains legible through the shape and brightness of its reflections."
+    },
+    {
+      "title": "Sculpted Hair Campaign",
+      "category": "Hair",
+      "prompt": "A modern hair campaign photograph with controlled bands of light tracing the shape of the existing hairstyle. Let wider reflections follow smooth sections and smaller highlights pick out individual curls, flyaways or strands where they catch the light. Keep the shadowed areas rich enough to show the direction and density of the hair. Preserve natural differences in color and texture from the roots to the ends."
+    },
+    {
+      "title": "Bare Texture in Raking Light",
+      "category": "Skin",
+      "prompt": "An honest beauty study with light skimming across the surface of the skin from the side. Fine facial hair, pores and small raised details become visible where the light grazes them, with gentle fill preserving the darker side. Keep tiny highlights measured and retain the natural variations around the nose, cheeks and forehead. The finish feels like a close photographic observation with a lightly edited tonal range."
+    },
+    {
+      "title": "Beauty Color Accent",
+      "category": "Creative Beauty",
+      "prompt": "A modern beauty editorial with a carefully placed wash of colored light along one side of the frame. Keep a neutral main light on the face so makeup and skin still have distinguishable, believable colors. The colored reflection fades gradually across nearby surfaces and catches only the edges it can plausibly reach. Preserve the texture of skin, hair and makeup so the color feels like light falling onto a real scene."
+    }
+  ]
+}

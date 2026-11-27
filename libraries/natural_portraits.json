@@ -1,0 +1,47 @@
+{
+  "name": "Natural Contemporary Portraits",
+  "version": "1.0",
+  "description": "Believable, lightly edited portraits that favor real expressions, ordinary locations, and familiar daylight.",
+  "presets": [
+    {
+      "title": "Overcast Daylight Portrait",
+      "category": "Natural Light",
+      "prompt": "A natural portrait in broad overcast daylight, with a faint lift in brightness on upward-facing surfaces and gentle shadows under the chin and brow. Use an understated color balance that keeps skin tones and the nearby environment believable. Keep both eyes sharp where the angle allows, with enough background detail to place the subject. The light feels like an ordinary cloudy day caught clearly by the camera."
+    },
+    {
+      "title": "Open-Door Daylight Portrait",
+      "category": "Natural Light",
+      "prompt": "A portrait made just inside an open doorway, with bright reflected daylight reaching the front of the subject and falling away quickly into the existing interior. Let the light reflect in the eyes and keep a little of the room visible in the darker tones. Color and focus feel like an ordinary exposure made from a few steps away. Keep the subject's gesture and surroundings as described."
+    },
+    {
+      "title": "Bounce from Nearby Walls",
+      "category": "Natural Light",
+      "prompt": "A natural portrait lit by daylight bouncing off nearby surfaces in the scene. One side of the face has a faint reflected tint, and the other is filled gently by the open sky. Shadows stay soft enough to hold expression and skin detail. Let the color variation feel local to the light, with neighboring colors and white balance still easy to recognize in the same frame."
+    },
+    {
+      "title": "Mid-Conversation Candid",
+      "category": "Candid",
+      "prompt": "A candid portrait made during a conversation, with attention on the expression already described. Focus lands on the eyes as the face turns just slightly, and a moving hand can retain a touch of blur. Keep the camera angle conversational and the edge of the frame a little loose. Existing details in the surroundings stay visible enough to give the moment a believable context."
+    },
+    {
+      "title": "Unposed Environmental Portrait",
+      "category": "Environmental",
+      "prompt": "An everyday environmental portrait that gives the subject and the place comparable visual weight. Hold moderate depth of field so nearby objects and surface details remain readable, while the eye still settles naturally on the person. Keep the camera at a familiar standing or seated height. Soft contrast and ordinary color make the scene feel like a record of a real setting and an unguarded moment."
+    },
+    {
+      "title": "Sunlight Through Leaves",
+      "category": "Natural Light",
+      "prompt": "A natural portrait with a patchwork of sunlight and shade from foliage outside the frame. Let the brighter patches vary in size and have believable soft edges wherever the leaves are farther away. Keep the face readable and hold recoverable detail in the brightest patches on clothing and skin. The existing surroundings retain their normal color with a slight green reflection only where it could naturally fall."
+    },
+    {
+      "title": "Informal Group Portrait",
+      "category": "Group",
+      "prompt": "An informal group portrait where everyone shares the same believable light and focus. Leave enough depth to keep faces at slightly different distances readable and keep people near the edges of the frame in natural proportion. Small variations in posture and eye contact give the moment its ease. Bring the group and nearby surroundings into the same exposure so it feels like one quick photograph."
+    },
+    {
+      "title": "Lightly Edited Digital Portrait",
+      "category": "Portrait Finish",
+      "prompt": "A contemporary portrait with the neutral color and modest contrast of a lightly edited digital photograph. Keep small creases, freckles and uneven color visible in the focus plane, with a gentle transition from well-lit skin into shadow. Preserve the existing framing, light direction and expression. Let background detail fall off at the pace already suggested by the scene, with a finish that feels individually photographed."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Studio Lighting",
+  "version": "1.0",
+  "description": "Lighting-only suffixes describing the shape, direction, falloff, and reflections of distinct studio setups.",
+  "presets": [
+    {
+      "title": "Clamshell Softbox Fill",
+      "category": "Paired Sources",
+      "prompt": "A broad softbox above the lens and a weaker reflection from below give the scene a clean clamshell lighting pattern. Upper surfaces have a gentle highlight, and shadows beneath brows, lips and other raised forms stay shallow. A larger upper catchlight and a faint lower reflection give the lighting a clear direction. Keep the scene and framing as described and let the light follow their existing shapes."
+    },
+    {
+      "title": "Butterfly Beauty Dish",
+      "category": "Single Key",
+      "prompt": "A centered beauty dish sits slightly above camera height, producing the short, defined butterfly-shaped shadow directly beneath the nose in a frontal portrait. Light falls evenly across the two cheeks and gives the forward-facing planes small, clear highlights. A soft return from the set preserves texture under the jaw. Apply the lighting pattern to the existing subject and keep the background at its original level."
+    },
+    {
+      "title": "Rembrandt with Negative Fill",
+      "category": "Sculpted Shadow",
+      "prompt": "An elevated key from one side produces the small triangle of light on the far cheek typical of Rembrandt lighting. The far side stays noticeably darker with subtle reflected tone around the eye and jaw. Let the shadow edge feel soft enough to retain fine detail while the shape remains legible. The treatment leaves the existing composition and color palette to guide the rest of the frame."
+    },
+    {
+      "title": "Gridded Strip Side Light",
+      "category": "Single Key",
+      "prompt": "A tall, gridded strip light from the side creates a narrow vertical reflection and a quick drop into shadow. Let the reflection track each curved surface and catch fine edges where the source reaches them. Spill falls away before it floods the background, keeping adjacent forms separated. Preserve the original subject and framing and let the existing materials determine how strongly the strip is reflected."
+    },
+    {
+      "title": "Large-Scrim Wrap",
+      "category": "Diffusion",
+      "prompt": "A very large diffusion scrim gives the scene a wide, soft source. Its reflection covers a broad area and follows the curvature of the subject, with long transitions between light and shadow. Nearby surfaces receive enough spill to reveal their texture, and the overall light reads as coming from one side. Keep the existing framing and materials and let the diffusion affect only how the light falls."
+    },
+    {
+      "title": "Hard Fresnel Key",
+      "category": "Single Key",
+      "prompt": "A focused Fresnel spotlight provides a hard directional key with a clearly defined shadow edge. The beam is brighter at its center and falls away at the margins, making small relief and texture stand out. Keep a little ambient detail beyond the lit area so the rest of the scene stays coherent. The source feels like a single controlled pool of light placed over the existing composition."
+    },
+    {
+      "title": "Flagged Split Lighting",
+      "category": "Sculpted Shadow",
+      "prompt": "A flagged studio key illuminates one side of the subject and leaves the other in much deeper shadow. The dividing line follows the bridge, edge or most prominent ridge visible from the camera. Very little spill reaches the shadow side, where a weak return still describes the outline. Let the existing pose and perspective determine how the split appears across the frame."
+    },
+    {
+      "title": "High-Key Sweep with Separate Lights",
+      "category": "Background Lighting",
+      "prompt": "Separate background lights bring the backdrop to a bright, even value while a softer key exposes the subject independently. Light-toned edges stay distinct from the backdrop and small shadows remain where surfaces overlap. Bright fabric and skin retain detail near the white point. Keep the existing framing and use the light separation to give the photograph an airy, carefully exposed studio finish."
+    }
+  ]
+}

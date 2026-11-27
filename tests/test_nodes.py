@@ -6,9 +6,20 @@ import sys
 import tempfile
 import types
 import unittest
+from collections import Counter
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
+CONTEMPORARY_LIBRARIES = (
+    "beauty_photography.json",
+    "fashion_editorial.json",
+    "glamour_photography.json",
+    "lifestyle_photography.json",
+    "modern_camera_looks.json",
+    "natural_portraits.json",
+    "social_media_photography.json",
+    "studio_lighting.json",
+)
 
 class DummyRoutes:
     def get(self, path):
@@ -55,13 +66,67 @@ class TestCameraPromptPresets(unittest.TestCase):
 
     def test_all_json_libraries_are_valid(self):
         libraries = sorted((PROJECT / "libraries").glob("*.json"))
-        self.assertEqual(len(libraries), 8)
+        self.assertEqual(len(libraries), 16)
         for path in libraries:
             with self.subTest(library=path.name):
                 data = self.module._read_and_validate(path.read_bytes())
                 self.assertGreater(len(data), 0)
                 self.assertEqual(len({p["title"].casefold() for p in data}), len(data))
                 self.assertNotIn(self.module.NO_PRESET, {p["title"] for p in data})
+
+    def test_contemporary_libraries_are_selectable_and_compose(self):
+        node = self.module.CameraPromptPresets()
+        choices = node.INPUT_TYPES()["required"]["library"][0]
+        base = "An everyday scene with a person sitting by a table."
+
+        for filename in CONTEMPORARY_LIBRARIES:
+            library = f"built_in:{filename}"
+            with self.subTest(library=library):
+                self.assertIn(library, choices)
+                path = PROJECT / "libraries" / filename
+                raw = json.loads(path.read_text(encoding="utf-8"))
+                self.assertEqual(set(raw), {"name", "version", "description", "presets"})
+                for field in ("name", "version", "description"):
+                    self.assertIsInstance(raw[field], str)
+                    self.assertTrue(raw[field].strip())
+                presets = self.module._load_presets(library)
+                self.assertEqual(presets, raw["presets"])
+
+                request = types.SimpleNamespace(query={"library": library})
+                response = asyncio.run(self.module.list_presets(request))
+                self.assertEqual(response.status, 200)
+                self.assertEqual(json.loads(response.body)["presets"], [
+                    {"title": preset["title"], "category": preset["category"]}
+                    for preset in presets
+                ])
+
+                for preset in presets:
+                    title, suffix = preset["title"], preset["prompt"]
+                    with self.subTest(preset=title):
+                        self.assertIs(node.VALIDATE_INPUTS(library, title), True)
+                        self.assertEqual(node.compose(base, library, title), (
+                            f"{base}\n\n{suffix}", suffix, title,
+                        ))
+
+    def test_contemporary_presets_are_unique_across_bundled_libraries(self):
+        bundled = {
+            path.name: self.module._load_presets(f"built_in:{path.name}")
+            for path in (PROJECT / "libraries").glob("*.json")
+        }
+
+        def normalized(value):
+            return " ".join(value.split()).casefold()
+
+        for field in ("title", "prompt"):
+            counts = Counter(
+                normalized(preset[field])
+                for presets in bundled.values()
+                for preset in presets
+            )
+            for filename in CONTEMPORARY_LIBRARIES:
+                for preset in bundled[filename]:
+                    with self.subTest(library=filename, preset=preset["title"], field=field):
+                        self.assertEqual(counts[normalized(preset[field])], 1)
 
     def test_example_json_libraries_are_valid(self):
         examples = sorted((PROJECT / "examples").glob("*.json"))

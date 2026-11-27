@@ -1,0 +1,47 @@
+{
+  "name": "Contemporary Social Media Photography",
+  "version": "1.0",
+  "description": "Contemporary creator and personal-feed photography focused on viewpoint, framing, and shareable presentation.",
+  "presets": [
+    {
+      "title": "Arm's-Length Front-Camera Selfie",
+      "category": "Selfie",
+      "prompt": "A recent front-camera selfie with the slight perspective exaggeration of a lens held at arm's length. The nearest features read a little larger, with softly processed fine detail and enough surrounding context to place the scene. Keep the face within familiar proportions and preserve the existing ambient light. The framing feels adjusted by the person taking the photo, with a small natural tilt or uneven margin."
+    },
+    {
+      "title": "Mirror Outfit Check",
+      "category": "Mirror Selfie",
+      "prompt": "A modern mirror photograph framed to show the outfit the subject is already wearing. Keep the reflection optically consistent, with room around the figure and believable straight lines at the mirror edges. The camera can appear naturally in the reflection if the composition calls for it. Preserve the room's light, the drape of the clothes and the slightly off-center framing of a quick outfit check."
+    },
+    {
+      "title": "Carousel Cover Portrait",
+      "category": "Creator Feed",
+      "prompt": "A creator-feed cover photograph with a clear central read at thumbnail size. Keep the main expression or gesture close to the center and leave useful space around the edges so the image can take a vertical crop. Give the main subject a little more local contrast than the surrounding scene. Preserve the setting and colors while keeping the composition balanced as a standalone photograph."
+    },
+    {
+      "title": "Photo Dump Candid",
+      "category": "Casual Feed",
+      "prompt": "An unguarded digital photograph that could sit among a group of casual photos from the same day. Leave the horizon a little imperfect if the moment suggests it, with detail and exposure that vary naturally across the frame. Let the focus land on the immediate point of attention and leave peripheral activity present. The original subject and location feel specific, like a quick memory kept straight from the camera roll."
+    },
+    {
+      "title": "Late-Night Friend Snapshot",
+      "category": "Night Out",
+      "prompt": "A casual phone photo taken by a friend in low light with the LED flash close to the lens. The nearest person catches a brief, slightly cool burst of light while the existing background stays dim and retains patches of its original color. Slight unevenness at the frame edges and a little shadow noise give it the immediacy of a quick camera-roll picture. Keep the expression and gesture spontaneous."
+    },
+    {
+      "title": "Creator Talking-to-Camera Still",
+      "category": "Creator Feed",
+      "prompt": "A contemporary creator portrait with the eye-level view of a camera set up for someone to speak directly to it. Keep their head and upper body comfortably inside the frame, with ordinary perspective and readable details in the nearby setting. Soft light keeps both sides of the face usable, and a moderate focus falloff separates the setting gently. Preserve the existing expression and environment so the frame feels personal."
+    },
+    {
+      "title": "Overhead Feed Flat Lay",
+      "category": "Feed Composition",
+      "prompt": "A straight-down social-feed photograph of the objects already present in the scene. Keep the camera square to the surface so the edges and spacing look deliberate from above. Soft directional light leaves shallow contact shadows, with enough depth to retain texture on objects at different heights. The arrangement keeps its own colors and small imperfections, with enough clear space around it to read on a phone."
+    },
+    {
+      "title": "Handheld Story-Style Frame",
+      "category": "Casual Feed",
+      "prompt": "A vertical handheld photo with the timing of a quick personal story update. Frame around the activity already described, leaving some air above or beside the point of interest so the composition feels caught as it happened. Use the exposure and color of the surrounding light, with slightly softer detail toward the frame edges. Keep the photograph itself clean and let the posture and framing suggest its casual origin."
+    }
+  ]
+}
